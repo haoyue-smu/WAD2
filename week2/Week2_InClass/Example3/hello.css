@@ -1,0 +1,29 @@
+#one{
+    background-color: yellow;
+    width: 300px;
+    height: 500px;
+    /* set the parent to the center
+    margin: auto is primarily designed for horizontally centering block-level elements within their containing block. It works by distributing available horizontal space equally to the left and right margins, effectively pushing the element to the center.
+    
+    */
+
+    /*margin auto works for display block whereas img is display in line*/
+    margin:auto;
+
+    /*flex align next to each other*/
+    display: flex;
+    flex-direction: column;
+    /*vertically center*/
+    justify-content: center;
+    /*horizontoal center non-text*/
+    align-items:center;
+    /*horizontoal center text*/
+    text-align: center;
+
+
+}
+
+img{
+    
+    width: 70%;
+}
